@@ -1,0 +1,37 @@
+order_id,customer,region,product,category,quantity,unit_price,order_date,status
+F-1001,Acorn Studio,West,Canvas Tote,Accessories,3,18.00,2026-01-04,paid
+F-1002,Northwind Desk,East,Desk Lamp,Home,1,42.50,2026-01-05,paid
+F-1003,Blue Harbor,South,Ceramic Mug,Kitchen,6,12.00,2026-01-06,paid
+F-1004,Cedar & Co,West,Notebook Set,Stationery,4,9.75,2026-01-07,refunded
+F-1005,Acorn Studio,West,Canvas Tote,Accessories,2,18.00,2026-01-09,paid
+F-1006,Lumen Lab,North,USB Hub,Electronics,2,27.00,2026-01-10,paid
+F-1007,Blue Harbor,South,Ceramic Mug,Kitchen,3,12.00,2026-01-11,pending
+F-1008,Paper Kite,East,Notebook Set,Stationery,8,9.75,2026-01-12,paid
+F-1009,Northwind Desk,East,Desk Lamp,Home,2,42.50,2026-01-14,paid
+F-1010,Cedar & Co,West,Linen Apron,Kitchen,1,24.00,2026-01-15,paid
+F-1011,Lumen Lab,North,USB Hub,Electronics,1,27.00,2026-01-16,cancelled
+F-1012,Acorn Studio,West,Wool Beanie,Accessories,5,16.00,2026-01-18,paid
+F-1013,Paper Kite,East,Desk Lamp,Home,1,42.50,2026-01-19,paid
+F-1014,Blue Harbor,South,Linen Apron,Kitchen,2,24.00,2026-01-21,paid
+F-1015,Northwind Desk,East,Canvas Tote,Accessories,4,18.00,2026-01-22,paid
+F-1016,Cedar & Co,West,Ceramic Mug,Kitchen,10,12.00,2026-01-23,paid
+F-1017,Lumen Lab,North,Desk Lamp,Home,3,42.50,2026-01-25,paid
+F-1018,Paper Kite,East,USB Hub,Electronics,2,27.00,2026-01-26,pending
+F-1019,Acorn Studio,West,Notebook Set,Stationery,6,9.75,2026-01-28,paid
+F-1020,Blue Harbor,South,Wool Beanie,Accessories,2,16.00,2026-01-29,paid
+F-1021,Northwind Desk,East,Linen Apron,Kitchen,3,24.00,2026-02-01,paid
+F-1022,Cedar & Co,West,USB Hub,Electronics,1,27.00,2026-02-02,refunded
+F-1023,Lumen Lab,North,Canvas Tote,Accessories,2,18.00,2026-02-04,paid
+F-1024,Paper Kite,East,Ceramic Mug,Kitchen,4,12.00,2026-02-05,paid
+F-1025,Acorn Studio,West,Desk Lamp,Home,1,42.50,2026-02-07,paid
+F-1026,Blue Harbor,South,Notebook Set,Stationery,5,9.75,2026-02-08,paid
+F-1027,Northwind Desk,East,Wool Beanie,Accessories,3,16.00,2026-02-10,paid
+F-1028,Cedar & Co,West,Desk Lamp,Home,2,42.50,2026-02-11,paid
+F-1029,Lumen Lab,North,Linen Apron,Kitchen,1,24.00,2026-02-13,cancelled
+F-1030,Paper Kite,East,Canvas Tote,Accessories,7,18.00,2026-02-14,paid
+F-1031,Acorn Studio,West,USB Hub,Electronics,2,27.00,2026-02-16,paid
+F-1032,Blue Harbor,South,Desk Lamp,Home,1,42.50,2026-02-18,pending
+F-1033,Northwind Desk,East,Ceramic Mug,Kitchen,8,12.00,2026-02-19,paid
+F-1034,Cedar & Co,West,Wool Beanie,Accessories,4,16.00,2026-02-21,paid
+F-1035,Lumen Lab,North,Notebook Set,Stationery,3,9.75,2026-02-22,paid
+F-1036,Paper Kite,East,Linen Apron,Kitchen,2,24.00,2026-02-24,paid
