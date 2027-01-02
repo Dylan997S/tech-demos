@@ -1,0 +1,6 @@
+[server]
+transport = "streamable-http"
+host = "127.0.0.1"
+port = 8932
+auth_key = "<YOUR_256_BIT_AUTH_KEY>"
+stateless_http = false
