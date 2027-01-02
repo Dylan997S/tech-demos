@@ -1,0 +1,17 @@
+import { copyFileSync, mkdirSync, readdirSync } from "node:fs"
+import { dirname, join } from "node:path"
+import { fileURLToPath } from "node:url"
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..")
+const from = join(root, "node_modules/@mediapipe/tasks-vision/wasm")
+const to = join(root, "public/mediapipe/wasm")
+
+mkdirSync(to, { recursive: true })
+
+for (const file of readdirSync(from)) {
+  if (file.startsWith("vision_wasm")) {
+    copyFileSync(join(from, file), join(to, file))
+  }
+}
+
+console.log(`Copied MediaPipe vision WASM to ${to}`)
